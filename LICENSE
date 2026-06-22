@@ -1,0 +1,30 @@
+Copyright (c) 2026 Muhammad Haris. All Rights Reserved.
+
+This software, including all source code, designs, branding (the "NumGuard"
+name and shield mark), documentation, and associated files in this project
+(the "Software"), is the exclusive property of Muhammad Haris.
+
+Permission is granted to Muhammad Haris, and to anyone he explicitly
+authorizes, to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, for any purpose, without restriction.
+
+No other person or entity may copy, modify, distribute, publish, sublicense,
+or sell copies of this Software, in whole or in part, without prior written
+permission from Muhammad Haris.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+Note on third-party components: this project uses open-source libraries
+(React, Express, Expo, and others listed in the package.json files in each
+folder) which remain under their own original licenses (mostly MIT). Using
+them here does not transfer their copyright to you, but it does not restrict
+your use of NumGuard either — this is completely standard and is how nearly
+all modern software is built. You do not owe their authors anything or need
+to ask their permission to run, modify, or publish NumGuard.

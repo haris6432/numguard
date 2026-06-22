@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "NumGuard",
+    "slug": "numguard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "numguard",
+    "backgroundColor": "#FAF7F0",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.numguard.app"
+    },
+    "android": {
+      "package": "com.numguard.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F1B2D",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

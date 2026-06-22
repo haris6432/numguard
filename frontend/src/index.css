@@ -1,0 +1,67 @@
+:root {
+  /* Color tokens */
+  --ink: #0F1B2D;
+  --ink-soft: #1C2C44;
+  --paper: #FAF7F0;
+  --paper-dim: #F0EBDE;
+  --amber: #E8A33D;
+  --amber-deep: #C7822A;
+  --safe: #3A7D5C;
+  --risk: #B0473D;
+  --line: #DDD5C4;
+  --text-muted: #5C6378;
+
+  /* Type */
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a { color: inherit; text-decoration: none; }
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input, button, textarea, select {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--amber);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
